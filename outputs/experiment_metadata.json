@@ -1,0 +1,21 @@
+{
+  "research_topic": "Machine Learning-Based Late Delivery Risk Prediction for Supply Chain Resilience",
+  "dataset_rows": 180519,
+  "dataset_columns": 56,
+  "training_rows": 144650,
+  "testing_rows": 35869,
+  "target": "Late_delivery_risk",
+  "models": [
+    "Logistic Regression",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "best_model": "Random Forest",
+  "best_roc_auc": 0.7674948954581031,
+  "excluded_leakage_variables": [
+    "Days for shipping (real)",
+    "Delivery Status",
+    "Order Status",
+    "shipping date (DateOrders)"
+  ]
+}
